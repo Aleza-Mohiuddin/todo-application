@@ -20,3 +20,15 @@ time { font-size: .9rem; color: #566579; }
 .actions button { padding: 5px 10px; }
 .actions .delete { color: #a11d1d; }
 .task input:checked + .title { text-decoration: line-through; color: #7d8897; }
+
+/* Small screens */
+@media (max-width: 640px) {
+  body { padding: 16px 10px; }
+  .task-form { flex-direction: column; align-items: stretch; }
+  .task-form input, .task-form select { width: 100%; }
+  .filters button { flex: 1; }
+  .task { grid-template-columns: auto auto 1fr; }
+  .title { grid-column: 2 / -1; }
+  .priority { grid-column: 2; }
+  .actions { grid-column: 2 / -1; }
+}
